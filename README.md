@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @Jshivam0110
+- 👋 Hi, I’m LuciferCrypt666
 - 👀 I’m interested in full stack development and software development
-- 🌱 I’m currently learning django and OOP's Concepts
+- 🌱 I’m currently learning Agentic AI and Data Engineering.
 
 
 
