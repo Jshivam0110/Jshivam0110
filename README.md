@@ -1,5 +1,5 @@
-- 👋 Hi, I’m LuciferCrypt666
-- 👀 I’m interested in full stack development and software development
+- 👋 Hi, I’m Shivam Jaiswal , As Senior Software Engineer having 5+ years of experience.
+- 👀 I’m exploring AI Data Streaming Platform Engineer Roadmap.
 - 🌱 I’m currently learning Agentic AI and Data Engineering.
 
 
